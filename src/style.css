@@ -1,0 +1,250 @@
+/* This file contains global styles for my site */
+
+:root {
+    /* Vars will be here later */
+    font-family: SF Pro, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+    --h1-font-size: 26px;
+    --h2-font-size: 22px;
+    --h1-font-weight: 700;
+    --h2-font-weight: 600;
+    --h1-color: #2c3a6a;
+    --h2-color: #4b87ff;
+
+    /*Page Coloring */
+    --primary-color: #DFF3FF;
+    --secondary-color: #2c3a6a;
+}
+
+body {
+    /* Global body styles will be here later */
+    background-color: var(--primary-color);
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+
+    & h1 {
+        font-size: var(--h1-font-size);
+        font-weight: var(--h1-font-weight);
+        color: var(--h1-color);
+    }
+
+    & h2 {
+        position: relative;
+        font-size: var(--h2-font-size);
+        font-weight: var(--h2-font-weight);
+        color: var(--h2-color);
+        margin: 0;
+        padding: 3px;
+    }
+
+    & h4 {
+        position: relative;
+        width: fit-content;
+        font-size: 16px;
+        font-weight: 500;
+        color: var(--h2-color);
+        margin: 0;
+        padding: 3px;
+
+        &::before {
+            content: "";
+            width: 0;
+            transition: width 0.2s ease-in-out;
+        }
+
+        &:hover {
+            &:before {
+                content: "";
+                background-color: var(--h2-color);
+                position: absolute;
+                width: 100%;
+                height: 2px;
+                bottom: 2px;
+                left: 0;
+            }
+        }
+    }
+
+    & p {
+        margin: 3px;
+        padding: 3px;
+    }
+
+    .wave {
+        width: 100%;
+        height: 9px;
+
+        .wave-path {
+            fill: var(--secondary-color);
+            border-radius: 3px;
+        }
+    }
+
+    #section-header {
+        /* Positioning */
+        width: 90vw;
+        padding: 0 50px;
+
+        #header-content {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+        }
+    }
+
+    main {
+        display: flex;
+        flex-direction: row;
+
+        section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 25px;
+        }
+
+        /* Sidebar Container */
+        #overview-content-container {
+            height: 70vh;
+            width: 20vw;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-start;
+            padding-top: 50px;
+
+            #profile {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                #profile-picture {
+                    width: 200px;
+                    height: 200px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    object-position: center;
+                    outline: 2px dashed var(--secondary-color);
+                    outline-offset: -1px;
+                }
+
+                #name-header {
+                    font-weight: 700;
+                    font-size: 1.5em;
+                    color: var(--secondary-color) !important;
+                }
+            }
+        }
+
+        /* Main Content Container */
+        #main-content-container {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            width: 70vw;
+
+            #showcase {
+                .track {
+                    overflow: scroll;
+                    margin-top: 10px;
+                    padding: 5px;
+                    width: 100%;
+                    display: flex;
+                    justify-content: flex-start;
+                    align-items: center;
+                    gap: 1rem;
+
+                    .img-container {
+                        min-width: 200px;
+                        height: 200px;
+                        position: relative;
+                        overflow: hidden;
+
+                        .img-icon {
+                            text-align: center;
+                            font-size: 14px;
+                            color: var(--secondary-color);
+                            margin-top: 5px;
+                            background-color: rgba(255, 255, 255, 0.55);
+                            backdrop-filter: blur(20px);
+                            border-radius: 6px;
+                            position: absolute;
+                            padding: 2px;
+                            margin: 5px;
+                            top: 0;
+                            right: 0;
+                        }
+
+                        .img-title {
+                            text-align: center;
+                            font-size: 14px;
+                            color: var(--secondary-color);
+                            margin-top: 5px;
+                            background-color: rgba(255, 255, 255, 0.55);
+                            backdrop-filter: blur(20px);
+                            border-radius: 6px;
+                            position: absolute;
+                            padding: 2px;
+                            margin: 5px;
+                            bottom: 0;
+                            right: 0;
+                        }
+
+                    }
+                }
+
+                .track img {
+                    flex: 0 0 auto;
+                    width: 200px;
+                    aspect-ratio: 1/1;
+                    object-fit: cover;
+                    border-radius: 12px;
+                    background-color: lightgrey;
+                }
+            }
+        }
+    }
+
+    footer {
+        /* Positioning */
+        width: 90vw;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 0 50px;
+
+        /* Styling */
+        margin-top: 50px;
+
+        h2 {
+            padding: 0;
+        }
+
+        #links {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 20px;
+            margin-left: 10px;
+            padding-top: 10px;
+
+            .social-link {
+                color: var(--secondary-color);
+                font-size: 16px;
+                text-decoration: none;
+                transition: scale 0.07s ease-out;
+
+                &:hover {
+                    scale: 1.15;
+                }
+            }
+        }
+    }
+}
