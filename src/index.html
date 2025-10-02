@@ -8,12 +8,17 @@
     <meta name="description" content="The personal website of Cole, an athlete, student, and more.">
     <meta name="author" content="Cole Fekete">
 
-    <title>Cole's Website</title>
+    <title>Cole Fekete</title>
 
     <link rel="icon" href="./assets/icon.jpg" type="image/jpeg">
     <link rel="stylesheet" href="style.css">
+
+    <!-- This is for tooltip injection-->
+    <link rel="stylesheet" href="tooltips/tooltips.css">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
     <script src="main.js" defer></script>
+    <script src="tooltips/tooltips.mjs" defer></script>
 
     <!-- Social Sharing -->
     <meta property="og:title" content="Cole's Website">
@@ -32,11 +37,11 @@
     <!-- Header -->
     <header id="section-header">
         <div id="header-content">
-            <h1>Academics</h1>
-            <h1>Athletics</h1>
-            <h1>Home</h1>
-            <h1>Software</h1>
-            <h1>Hardware</h1>
+            <h1 id="academics">Academics</h1>
+            <h1 id="athletics">Athletics</h1>
+            <h1 id="index">Home</h1>
+            <h1 id="software">Software</h1>
+            <h1 id="hardware">Hardware</h1>
         </div>
         <svg class="wave" height="7px" width="100%" viewBox="0 0 594 6" preserveAspectRatio="none" fill="none"
             xmlns="http://www.w3.org/2000/svg">
@@ -66,7 +71,7 @@
                 <img src="./assets/icon.jpg" id="profile-picture" alt="">
                 <h2 id="name-header">Cole Fekete</h2>
             </div>
-            <div id="Glace Facts">
+            <div id="glance-facts">
                 <h4><strong>Age:</strong> 13</h4>
                 <h4><strong>Height:</strong> 5' 7</h4>
                 <h4><strong>Weight:</strong> 136lbs</h4>
@@ -90,26 +95,33 @@
                     <div class="img-container">
                         <img src="./assets/swim-medals.jpg" alt="" loading="lazy">
                         <h5 class="img-icon"><i class="fas fa-dumbbell"></i></h5>
+                        <h5 class="img-icon img-info-icon"><i class="fas fa-info-circle" tooltip-title="Swim Medals" tooltip-description="These are the medals I have collected from swim over the years"></i>
+                        </h5>
                         <h5 class="img-title"><strong>Swim Medals</strong></h5>
                     </div>
                     <div class="img-container">
                         <img src="./assets/PC.jpg" alt="" loading="lazy">
                         <h5 class="img-icon"><i class="fas fa-tools"></i></h5>
+                        <h5 class="img-icon img-info-icon"><i class="fas fa-info-circle" tooltip-title="Current PC" tooltip-description="This is my current PC, it is built the following:/n **Case:** Hyte y60/n **GPU:** RX 6600/n **CPU:** Ryzen 5 4600G"></i>
+                        </h5>
                         <h5 class="img-title"><strong>Current PC</strong></h5>
                     </div>
                     <div class="img-container">
                         <img src="./assets/custom_wallpaper.png" alt="" loading="lazy">
                         <h5 class="img-icon"><i class="fas fa-palette"></i></h5>
+                        <h5 class="img-icon img-info-icon"><i class="fas fa-info-circle" tooltip-title="Phone Wallpaper" tooltip-description="This is my iOS inspiered Wallpaper all created in KLWP using Nova Launcher"></i></h5>
                         <h5 class="img-title"><strong>Phone Wallpaper</strong></h5>
                     </div>
                     <div class="img-container">
                         <img src="./assets/logo-work.png" alt="" loading="lazy">
                         <h5 class="img-icon"><i class="fas fa-palette"></i></h5>
+                        <h5 class="img-icon img-info-icon"><i class="fas fa-info-circle" tooltip-title="Logos" tooltip-description="These are logos that I have designed for various puropuses. Going clockwise from the top: RV-TV, Lousiville's (DFR)[https://www.skydio.com/resources/videos/louisville-launches-dfr-program-to-improve-safety-and-situational-awareness] program, Pacesetter Aqautics"></i></h5>
                         <h5 class="img-title"><strong>Logos</strong></h5>
                     </div>
                     <div class="img-container">
                         <img src="./assets/atg.png" alt="" loading="lazy">
                         <h5 class="img-icon"><i class="fas fa-code"></i></h5>
+                        <h5 class="img-icon img-info-icon"><i class="fas fa-info-circle" tooltip-title="Advanced Tab Groups" tooltip-description="This is my most popular project, a mod built for Zen Browser that adds native tab groups for people to use."></i></h5>
                         <h5 class="img-title"><strong>Advanced Tab Groups</strong></h5>
                     </div>
                 </div>

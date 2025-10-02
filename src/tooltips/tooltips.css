@@ -1,0 +1,65 @@
+:root {
+    /* Vars will be here later */
+    font-family: SF Pro, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+    --h1-font-size: 26px;
+    --h2-font-size: 22px;
+    --h1-font-weight: 700;
+    --h2-font-weight: 600;
+    --h1-color: #2c3a6a;
+    --h2-color: #4b87ff;
+
+    /*Page Coloring */
+    --primary-color: #DFF3FF;
+    --secondary-color: #2c3a6a;
+}
+
+.tooltip {
+    border-radius: 6px;
+    padding: 2px;
+    margin: 5px;
+    max-width: 200px;
+
+    #tooltip-title {
+        padding: 5px !important;
+        font-size: 16px;
+        margin: 0;
+        padding: 0;
+        color: var(--h2-color);
+    }
+
+    #tooltip-description {
+        font-size: 14px;
+        margin: 0;
+        padding: 3px;
+        color: var(--secondary-color);
+    }
+
+    #tooltip-container {
+        background-color: rgba(255, 255, 255, 0.55);
+        backdrop-filter: blur(20px);
+        border-radius: 6px;
+        padding: 2px;
+        margin: 5px;
+        max-width: 200px;
+    }
+
+    #tooltip-arrow {
+        width: 20px;
+        height: 20px;
+        clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        background-color: rgba(255, 255, 255, 0.55);
+        backdrop-filter: blur(20px);
+        rotate: 180deg;
+        position: absolute;
+        bottom: -13px;
+        left: calc(50% - 15px);
+    }
+
+    &[position="bottom"] {
+        #tooltip-arrow {
+            rotate: 0deg;
+            top: -12px;
+            bottom: unset;
+        }
+    }
+}
